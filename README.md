@@ -1,8 +1,8 @@
 # Thanksgiving Farm Escape — turkey-run-game-01
 
-[![make.fun bounty](https://make.fun/bounty/turkey-run-game-01/badge)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun rank](https://make.fun/bounty/turkey-run-game-01/rank)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun reward](https://make.fun/bounty/turkey-run-game-01/reward)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Ranger-putih/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Ranger-putih/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A complete, original turkey escape game for make.fun's **"Make the best turkey escape game"** bounty ($250, 20 paid places). The farmer wants you for Thanksgiving dinner — run 1000 m across the farmyard to the forest gate before he catches you.
 
